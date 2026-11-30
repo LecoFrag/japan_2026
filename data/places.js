@@ -471,6 +471,30 @@ window.PLACES = {
     tip: 'Endereço: 7-9-15 Ginza, Ginza gCUBE (subsolo ao 4º andar). Dias úteis 11h–20h; fins de semana e feriados 10h–20h (horários da inauguração, em 2025 — confirmar em ginza.refa.net). Não precisa reservar. Tax-free com passaporte. Atenção à voltagem: os aparelhos de cabelo vendidos no Japão costumam ser de 100 V — perguntar na loja pelos modelos bivolt/de viagem antes de comprar.',
     aka: ['ReFa', 'ReFa Ginza', 'Refa', 'gCUBE'], g: 'ReFa GINZA',
   },
+  'hakuhinkan': {
+    n: 'Hakuhinkan TOY PARK', jp: '博品館 TOY PARK 銀座本店', t: 'loja', c: 'tokyo', ll: [35.66793, 139.76096], img: false,
+    d: 'Uma das maiores lojas de brinquedos de Tóquio, com vários andares na ponta sul da Chuo-dori: brinquedos japoneses, pelúcias, miniaturas, jogos de mesa, itens de personagens e lembrancinhas curiosas. Fica a ~3 min a pé da ReFa e do GINZA SIX.',
+    tip: 'Endereço: 8-8-11 Ginza. Aberta normalmente ~11h–20h (confirmar). Tax-free com passaporte nas compras acima do mínimo.',
+    aka: ['Hakuhinkan', 'Toy Park', 'Hakuhinkan Toy Park'], g: '博品館 TOY PARK 銀座本店',
+  },
+  'onitsuka-ginza': {
+    n: 'Onitsuka Tiger GINZA RED Concept Store', jp: 'オニツカタイガー 銀座', t: 'loja', c: 'tokyo', ll: [35.67202, 139.76565], img: false,
+    d: 'Loja-conceito da Onitsuka Tiger, a marca japonesa de tênis retrô (o Mexico 66 é o modelo mais famoso), na Chuo-dori, perto do cruzamento de Ginza 4-chome. Comprar no Japão costuma sair bem mais barato que no Brasil.',
+    tip: 'Endereço: 4-5-1 Ginza (prédio Seishokan). A marca também tem a "Yellow Concept Store" (linha de moda) em 5-6-2 Ginza, na Harumi-dori, a 2 min dali. Tax-free com passaporte. Modelos populares esgotam em alguns tamanhos — vale provar e decidir na hora.',
+    aka: ['Onitsuka Tiger', 'Onitsuka', 'Mexico 66'], g: 'Onitsuka Tiger GINZA RED CONCEPT STORE',
+  },
+  'atmos-ginza': {
+    n: 'atmos Ginza', jp: 'アトモス 銀座', t: 'loja', c: 'tokyo', ll: [35.67330, 139.76547], img: false,
+    d: 'Loja de tênis da atmos, uma das redes de sneakers mais conhecidas do Japão, aberta em janeiro de 2026 na Namiki-dori. Trabalha com Nike, New Balance, Onitsuka Tiger e lançamentos e colaborações exclusivas.',
+    tip: 'Fica em Ginza 3-chome, a ~2 min da Daiso (Marronnier Gate) e da UNIQLO TOKYO. Tax-free com passaporte.',
+    aka: ['atmos', 'Atmos Ginza'], g: 'atmos Ginza',
+  },
+  'abc-mart-ginza': {
+    n: 'ABC-MART GRAND STAGE Ginza', jp: 'ABC-MART GRAND STAGE 銀座店', t: 'loja', c: 'tokyo', ll: [35.67424, 139.76590], img: false,
+    d: 'A "Grand Stage" é a linha maior e mais completa da ABC-Mart, a maior rede de calçados do Japão — a de Ginza tem a maior variedade de toda a rede: Nike, adidas, New Balance, Asics, Vans e outras, com numeração japonesa (em cm).',
+    tip: 'Endereço: 2-3-7 Ginza, na Namiki-dori, a ~2 min da estação Ginza-itchome (de onde sai o metrô para o teamLab). Aberta ~11h–21h. Perguntem pelo tax-free no caixa.',
+    aka: ['ABC-Mart', 'ABC Mart', 'Grand Stage'], g: 'ABC-MART GRAND STAGE 銀座',
+  },
   'ginza-itchome-sta': {
     n: 'Estação Ginza-itchome', jp: '銀座一丁目駅', t: 'estacao', c: 'tokyo', ll: [35.67400, 139.76730], w: 'Ginza-itchōme Station',
     d: 'Estação da linha Yurakucho (dourada) no norte de Ginza. Vai direto até Toyosu em ~7 min — é a ponte entre Ginza e o teamLab Planets.',

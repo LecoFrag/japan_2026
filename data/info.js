@@ -80,12 +80,12 @@ window.TODO = [
     ] },
 
   /* ------------------------------------------------------------ reservas */
-  { id: 'shinkansen', g: 'book', t: 'Comprar o Shinkansen Tóquio → Kyoto (10/12) — assento E', day: 'kt0', when: 'Até ~1 mês antes; para garantir o assento E, 1–2 semanas antes',
+  { id: 'shinkansen', g: 'book', t: 'Shinkansen Nozomi 29 — 10/12, Tokyo Station 11h30 → Kyoto 13h44 (comprado)', day: 'kt0', when: 'Já comprado ✓ — conferir o bilhete na véspera',
     x: [
-      'O que é: o trem-bala da linha Tokaido. O Nozomi (o mais rápido) faz Shinagawa/Tóquio → Kyoto em ~2h10–2h15, por cerca de ¥14.000–14.500 por pessoa com assento reservado.',
-      'Melhor forma: app/site oficial SmartEX (JR Central), em inglês, aceita cartões estrangeiros — alguns cartões falham no cadastro, então tenham um segundo cartão à mão. Dá para vincular a Suica ao bilhete e passar direto na catraca, ou retirar o bilhete de papel nas máquinas da estação.',
-      'Alternativa: comprar na hora, nas máquinas ou no balcão da estação Shinagawa (ou Tokyo). Num dia útil de dezembro costuma haver lugar, mas o assento E pode acabar.',
-      'Assento E = janela do lado direito indo para Kyoto. O Monte Fuji aparece ~40–45 min depois de sair de Tóquio, se o céu estiver limpo. Nos carros comuns, as fileiras são A-B-C | D-E.',
+      'Trem: Nozomi 29, linha Tokaido Shinkansen. Sai da Tokyo Station às 11h30 e chega a Kyoto às 13h44 (~2h14, direto).',
+      'Na véspera: confiram no app SmartEX (ou no bilhete de papel) o número do vagão e dos assentos. Se o bilhete estiver vinculado à Suica, é só passar o cartão na catraca do Shinkansen; se for de papel, ele entra e sai da catraca (não esqueçam de pegá-lo de volta).',
+      'Cheguem à Tokyo Station por volta das 11h: dá tempo de comprar o ekiben e achar a plataforma (as do Tokaido Shinkansen ficam do lado Yaesu). O trem fica pouco tempo parado — fiquem na marcação do vagão no chão da plataforma.',
+      'Lado direito (assento E) = janela virada para o Monte Fuji. Ele aparece ~40–45 min depois da saída, se o céu estiver limpo. Nos carros comuns, as fileiras são A-B-C | D-E.',
       'Malas grandes: se a soma de altura + largura + profundidade passar de 160 cm, é preciso reservar um assento com espaço para bagagem grande (última fileira do vagão) na própria compra. Malas menores vão no bagageiro acima dos bancos.',
       'O JR Pass não compensa neste roteiro (há só uma viagem longa de trem-bala).',
     ],
@@ -99,9 +99,9 @@ window.TODO = [
       'Atenção: meia-noite no Japão = meio-dia em Brasília (o Japão está 12 horas à frente).',
     ],
     links: [{ t: 'Shibuya Sky (oficial)', u: 'https://www.shibuya-scramble-square.com/sky/' }] },
-  { id: 'teamlab', g: 'book', t: 'Comprar o teamLab Planets — 09/12, horário de ~17h30', day: 'tk4', when: '1 a 3 semanas antes',
+  { id: 'teamlab', g: 'book', t: 'teamLab Planets — 09/12, entrada às 19h00 (comprado)', day: 'tk4', when: 'Já comprado ✓ — salvar o QR code na véspera',
     x: [
-      'Ingresso só online, com data e horário marcados, no site oficial. Preço dinâmico: adulto ~¥3.600–4.800 (dia útil à noite tende a ser mais barato).',
+      'Ingresso comprado para 09/12 às 19h00. Salvem o QR code no celular (e um print). Cheguem uns 10 min antes: de Ginza-itchome são ~7 min de metrô + ~10 min a pé.',
       'A visita dura ~1h30–2h e é feita descalço. Há salas com água até os joelhos: usem bermuda ou calça que dobre acima do joelho e evitem saia (há pisos espelhados). Armários gratuitos na entrada.',
       'A última entrada costuma ser 1 hora antes do fechamento.',
       'Se o Monte Fuji tomar o lugar do Dia 4, o teamLab precisa mudar de data — vejam na compra se o ingresso permite trocar.',
